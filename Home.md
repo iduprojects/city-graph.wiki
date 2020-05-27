@@ -12,8 +12,8 @@
 
 ## 2. [Классы Top-Level](Классы-Top-Level)
 
-2.1. Класс PhysicalObject
+2.1. Класс [PhysicalObject](PhysicalObject)
 
-2.2. Класс FunctionalObject
+2.2. Класс [FunctionalObject](FunctionalObject)
 
-2.2. Класс Agent
+2.2. Класс [Agent](foaf:Agent)
