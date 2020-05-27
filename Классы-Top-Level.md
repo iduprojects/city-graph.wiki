@@ -14,21 +14,21 @@
 
 Каждый PhysicalObject связан отношением hasGeometry с Геометрией (Geometry) – его пространственными координатами. Геометрия может быть в виде одного полигона или мультиполигона (несколько полигонов). Пример в формате JSON (просто для понимания, далее такой формат не используется):
 
-`Building_12345 : {`
+`Building_12345 : {
 
-   `class: "Building", /* просто в качестве примера, данная строка показывает принадлежность`
+   class: "Building", /* просто в качестве примера, данная строка показывает принадлежность
 
-   `к классу Building <- AreaObject <- PhysicalObject  */`
+   к классу Building <- AreaObject <- PhysicalObject  */
 
-   `address: "Some address formatted string",`
+   address: "Some address formatted string",
 
-   `hasGeometry: {`
+   hasGeometry: {
 
-	`class: "Geometry",`
+	class: "Geometry",
 
-	`coordinates: [125.6, 10.1]`
+	coordinates: [125.6, 10.1]
 
-`}`
+}`
 
 Класс Geometry содержит информацию о геометрии, набор координат.
 
