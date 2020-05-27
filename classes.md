@@ -26,7 +26,7 @@
 * [OutpatientClinic](OutpatientClinic)
 * [EducationalObject](EducationalObject)
 * [Preschool](Preschool)
-* [School34](School34)
+* [School](School)
 * [PublicObject](PublicObject)
 * [StreetFurniture](StreetFurniture)
 * [ReligiousObject](ReligiousObject)
