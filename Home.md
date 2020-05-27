@@ -17,3 +17,9 @@
 2.2. Класс [FunctionalObject](FunctionalObject)
 
 2.2. Класс [Agent](Agent)
+
+## 3. [Все классы](classes)
+
+## 4. [Все атрибуты](attributes)
+
+## 5. Дизайн-паттерны
