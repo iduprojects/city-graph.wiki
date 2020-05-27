@@ -16,4 +16,4 @@
 
 2.2. Класс [FunctionalObject](FunctionalObject)
 
-2.2. Класс [Agent](foaf:Agent)
+2.2. Класс [Agent](Agent)
