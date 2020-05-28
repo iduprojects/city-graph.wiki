@@ -40,7 +40,7 @@
 * [Group](Group)
 * [Organization](Organization)**
 * [OKATO](OKATO)**
-* [ОКТМО](ОКТМО)*
+* [ОКТМО](ОКТМО)**
 * [CadasterRegister](CadasterRegister)*
 * [WorkType](WorkType)*
 * [MajorRenovation](MajorRenovation)*
