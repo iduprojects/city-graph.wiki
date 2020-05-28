@@ -41,7 +41,7 @@
 * [Organization](Organization)**
 * [OKATO](OKATO)**
 * [ОКТМО](ОКТМО)**
-* [CadasterRegister](CadasterRegister)*
+* [CadasterRegister](CadasterRegister)**
 * [WorkType](WorkType)*
 * [MajorRenovation](MajorRenovation)*
 * [BuildingSeries](BuildingSeries)*
