@@ -32,7 +32,7 @@
 * [StreetFurniture](StreetFurniture)**
 * [ReligiousObject](ReligiousObject)
 * [SportsObject](SportsObject)
-* [TransportationObject](TransportationObject)*
+* [TransportationObject](TransportationObject)**
 * [PetrolFillingStation](PetrolFillingStation)
 * [MetroEntranceHall](MetroEntranceHall)
 * [Crosswalk](Crosswalk)
