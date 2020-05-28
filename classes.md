@@ -38,7 +38,7 @@
 * [Crosswalk](Crosswalk)
 * [Person](Person)
 * [Group](Group)
-* [Organization](Organization)*
+* [Organization](Organization)**
 * [OKATO](OKATO)*
 * [ОКТМО](ОКТМО)*
 * [CadasterRegister](CadasterRegister)*
