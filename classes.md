@@ -2,10 +2,10 @@
 * [AreaObject](AreaObject)**
 * [AdministrativeUnit](AdministrativeUnit)**
 * [Country](Country)*
-* [FederalOkrug](FederalOkrug)*
-* [Region](Region)*
-* [District](District)*
-* [Municipality](Municipality)*
+* [FederalOkrug](FederalOkrug)**
+* [Region](Region)**
+* [District](District)**
+* [Municipality](Municipality)**
 * [Land](Land)*
 * [Block](Block)*
 * [Building](Building)*
