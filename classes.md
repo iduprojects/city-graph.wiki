@@ -7,7 +7,7 @@
 * [District](District)**
 * [Municipality](Municipality)**
 * [Land](Land)**
-* [Block](Block)*
+* [Block](Block)**
 * [Building](Building)*
 * [Garage](Garage)
 * [TemporalBuilding](TemporalBuilding)
