@@ -8,48 +8,79 @@ B
 * [Block](Block)**
 * [BuildingSeries](BuildingSeries)**
 * [Building](Building)**
+
+C
+* [CadasterRegister](CadasterRegister)**
 * [CapitalConstruction](CapitalConstruction)
 * [Country](Country)**
+* [CulturalObject](CulturalObject)
+* [CommercialObject](CommercialObject)
+* [Crosswalk](Crosswalk)
+
+D
 * [District](District)**
+
+E
+* [EducationalObject](EducationalObject)
+
+F
 * [FederalOkrug](FederalOkrug)**
+
+G
 * [Garage](Garage)
+* [Group](Group)
+
+H
+* [Hospital](Hospital)
+
+I
 * [IndustrialObject](IndustrialObject)
+
+L
 * [Land](Land)**
 * [LivingObject](LivingObject)**
+
+M
+* [MajorRenovation](MajorRenovation)**
 * [MovableObject](MovableObject)**
 * [Municipality](Municipality)**
+* [MedicalObject](MedicalObject)
+* [MetroEntranceHall](MetroEntranceHall)
+
+N
 * [NatureObject](NatureObject)
 * [NetObject](NetObject)**
-* [PointObject](PointObject)**
-* [Region](Region)**
-* [SmallArchitecture](SmallArchitecture)**
-* [SocialObject](SocialObject)
-* [TemporalBuilding](TemporalBuilding)
-* [TechObject](TechObject)
-* [CommercialObject](CommercialObject)
-* [CulturalObject](CulturalObject)
-* [MedicalObject](MedicalObject)
-* [Hospital](Hospital)
-* [OutpatientClinic](OutpatientClinic)
-* [EducationalObject](EducationalObject)
-* [Preschool](Preschool)
-* [School](School)
-* [PublicObject](PublicObject)
-* [StreetFurniture](StreetFurniture)**
-* [ReligiousObject](ReligiousObject)
-* [SportsObject](SportsObject)
-* [TransportationObject](TransportationObject)**
-* [PetrolFillingStation](PetrolFillingStation)
-* [MetroEntranceHall](MetroEntranceHall)
-* [Crosswalk](Crosswalk)
-* [Person](Person)
-* [Group](Group)
+
+O
 * [Organization](Organization)**
 * [OKATO](OKATO)**
 * [ОКТМО](ОКТМО)**
-* [CadasterRegister](CadasterRegister)**
-* [WorkType](WorkType)**
-* [MajorRenovation](MajorRenovation)**
+* [OutpatientClinic](OutpatientClinic)
 
+P
+* [PointObject](PointObject)**
+* [Preschool](Preschool)
+* [Person](Person)
+* [PublicObject](PublicObject)
+* [PetrolFillingStation](PetrolFillingStation)
 * [PT_Route](PT_Route)**
+
+R
+* [Region](Region)**
+* [ReligiousObject](ReligiousObject)
+
+S
+* [SmallArchitecture](SmallArchitecture)**
+* [SocialObject](SocialObject)
+* [StreetFurniture](StreetFurniture)**
+* [SportsObject](SportsObject)
+* [School](School)
+
+T
+* [TemporalBuilding](TemporalBuilding)
+* [TechObject](TechObject)
+* [TransportationObject](TransportationObject)**
 * [Timetable](Timetable)**
+
+W
+* [WorkType](WorkType)**
