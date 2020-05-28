@@ -29,7 +29,7 @@
 * [Preschool](Preschool)
 * [School](School)
 * [PublicObject](PublicObject)
-* [StreetFurniture](StreetFurniture)*
+* [StreetFurniture](StreetFurniture)**
 * [ReligiousObject](ReligiousObject)
 * [SportsObject](SportsObject)
 * [TransportationObject](TransportationObject)*
