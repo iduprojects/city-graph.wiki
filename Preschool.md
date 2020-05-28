@@ -7,7 +7,7 @@
 | String| hasAddress | Адрес|  
 | Integer| hasHeight| Высота здания|  
 | Integer| hasFloors| Количество этажей|  
-| String| hasBuildingSeries| Серия здания|  
+| [BuildingSeries](BuildingSeries)| hasBuildingSeries| Серия здания|  
 | String| hasBuildingMaterial| Материал из которого построено здание|  
 | String| hasTitle| Название детского сада|  
 | String| hasWebsite| Веб-сайт|  
