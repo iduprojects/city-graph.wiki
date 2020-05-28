@@ -1,25 +1,31 @@
-* [MovableObject](MovableObject)**
-* [AreaObject](AreaObject)**
+A
+
+* [ApartmentType](ApartmentType)**?
 * [AdministrativeUnit](AdministrativeUnit)**
-* [Country](Country)**
-* [FederalOkrug](FederalOkrug)**
-* [Region](Region)**
-* [District](District)**
-* [Municipality](Municipality)**
-* [Land](Land)**
+* [AreaObject](AreaObject)**
+
+B
 * [Block](Block)**
+* [BuildingSeries](BuildingSeries)**
 * [Building](Building)**
-* [Garage](Garage)
-* [TemporalBuilding](TemporalBuilding)
 * [CapitalConstruction](CapitalConstruction)
+* [Country](Country)**
+* [District](District)**
+* [FederalOkrug](FederalOkrug)**
+* [Garage](Garage)
+* [IndustrialObject](IndustrialObject)
+* [Land](Land)**
+* [LivingObject](LivingObject)**
+* [MovableObject](MovableObject)**
+* [Municipality](Municipality)**
+* [NatureObject](NatureObject)
 * [NetObject](NetObject)**
 * [PointObject](PointObject)**
+* [Region](Region)**
 * [SmallArchitecture](SmallArchitecture)**
-* [LivingObject](LivingObject)**
-* [IndustrialObject](IndustrialObject)
-* [TechObject](TechObject)
-* [NatureObject](NatureObject)
 * [SocialObject](SocialObject)
+* [TemporalBuilding](TemporalBuilding)
+* [TechObject](TechObject)
 * [CommercialObject](CommercialObject)
 * [CulturalObject](CulturalObject)
 * [MedicalObject](MedicalObject)
@@ -44,7 +50,6 @@
 * [CadasterRegister](CadasterRegister)**
 * [WorkType](WorkType)**
 * [MajorRenovation](MajorRenovation)**
-* [BuildingSeries](BuildingSeries)**
-* [ApartmentType](ApartmentType)**?
+
 * [PT_Route](PT_Route)**
 * [Timetable](Timetable)**
