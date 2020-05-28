@@ -4,10 +4,10 @@
 Данный перечень подклассов исчерпывающий и состоит из четырех классов. Класс PhysicalObject как таковой не может быть использован непосредственно (то есть необходимо использовать один из подклассов). Если не один из них не подходит, необходимо обратиться к регламенту.
 
 ## Подклассы:
-* Класс MovableObject
-* Класс SquareObject
-* Класс NetObject
-* Класс PointObject
+* Класс [MovableObject](MovableObject)
+* Класс [SquareObject](SquareObject)
+* Класс [NetObject](NetObject)
+* Класс [PointObject](PointObject)
 
 ## Атрибуты:
 
