@@ -42,9 +42,9 @@
 * [OKATO](OKATO)**
 * [ОКТМО](ОКТМО)**
 * [CadasterRegister](CadasterRegister)**
-* [WorkType](WorkType)*
-* [MajorRenovation](MajorRenovation)*
-* [BuildingSeries](BuildingSeries)*
-* [ApartmentType](ApartmentType)*
-* [PT_Route](PT_Route)*
-* [Timetable](Timetable)*
+* [WorkType](WorkType)**
+* [MajorRenovation](MajorRenovation)**
+* [BuildingSeries](BuildingSeries)**
+* [ApartmentType](ApartmentType)**
+* [PT_Route](PT_Route)**
+* [Timetable](Timetable)**
