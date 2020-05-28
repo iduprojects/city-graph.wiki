@@ -13,7 +13,7 @@
 * [TemporalBuilding](TemporalBuilding)
 * [CapitalConstruction](CapitalConstruction)
 * [NetObject](NetObject)**
-* [PointObject](PointObject)*
+* [PointObject](PointObject)**
 * [SmallArchitecture](SmallArchitecture)*
 * [LivingObject](LivingObject)*
 * [IndustrialObject](IndustrialObject)
