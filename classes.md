@@ -15,7 +15,7 @@
 * [NetObject](NetObject)**
 * [PointObject](PointObject)**
 * [SmallArchitecture](SmallArchitecture)**
-* [LivingObject](LivingObject)*
+* [LivingObject](LivingObject)**
 * [IndustrialObject](IndustrialObject)
 * [TechObject](TechObject)
 * [NatureObject](NatureObject)
