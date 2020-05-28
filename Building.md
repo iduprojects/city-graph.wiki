@@ -26,6 +26,10 @@
 | [CadastreNumber](CadastreNumber)| hasCadastralNumber| Кадастровый номер| 
 | boolean| hasFailureStatus | Является ли сооружение аварийным|
 
+![](https://github.com/iduprojects/city-graph/blob/master/doc/img/building_ind.png)
+
+![](https://github.com/iduprojects/city-graph/blob/master/doc/img/building.png)
+
 ## Компетентностные вопросы:
 1. Какое положение дел обстоит с этажностью домов в городе, или на определённой области. Среднее и медианное значение этажности.
 2. Насколько ответственно относятся управляющие организации/собственники к состоянию своих зданий. Как часто проводят капитальный ремонт.
