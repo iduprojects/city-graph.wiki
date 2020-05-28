@@ -1,6 +1,6 @@
-* [MovableObject](MovableObject)*
-* [AreaObject](AreaObject)*
-* [AdministrativeUnit](AdministrativeUnit)*
+* [MovableObject](MovableObject)**
+* [AreaObject](AreaObject)**
+* [AdministrativeUnit](AdministrativeUnit)**
 * [Country](Country)*
 * [FederalOkrug](FederalOkrug)*
 * [Region](Region)*
