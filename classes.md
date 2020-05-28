@@ -8,7 +8,7 @@
 * [Municipality](Municipality)**
 * [Land](Land)**
 * [Block](Block)**
-* [Building](Building)*
+* [Building](Building)**
 * [Garage](Garage)
 * [TemporalBuilding](TemporalBuilding)
 * [CapitalConstruction](CapitalConstruction)
