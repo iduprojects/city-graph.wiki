@@ -39,7 +39,7 @@
 * [Person](Person)
 * [Group](Group)
 * [Organization](Organization)**
-* [OKATO](OKATO)*
+* [OKATO](OKATO)**
 * [ОКТМО](ОКТМО)*
 * [CadasterRegister](CadasterRegister)*
 * [WorkType](WorkType)*
