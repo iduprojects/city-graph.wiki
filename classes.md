@@ -45,6 +45,6 @@
 * [WorkType](WorkType)**
 * [MajorRenovation](MajorRenovation)**
 * [BuildingSeries](BuildingSeries)**
-* [ApartmentType](ApartmentType)**
+* [ApartmentType](ApartmentType)**?
 * [PT_Route](PT_Route)**
 * [Timetable](Timetable)**
