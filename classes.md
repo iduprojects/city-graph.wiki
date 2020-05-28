@@ -12,7 +12,7 @@
 * [Garage](Garage)
 * [TemporalBuilding](TemporalBuilding)
 * [CapitalConstruction](CapitalConstruction)
-* [NetObject](NetObject)*
+* [NetObject](NetObject)**
 * [PointObject](PointObject)*
 * [SmallArchitecture](SmallArchitecture)*
 * [LivingObject](LivingObject)*
