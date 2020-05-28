@@ -14,7 +14,7 @@
 * [CapitalConstruction](CapitalConstruction)
 * [NetObject](NetObject)**
 * [PointObject](PointObject)**
-* [SmallArchitecture](SmallArchitecture)*
+* [SmallArchitecture](SmallArchitecture)**
 * [LivingObject](LivingObject)*
 * [IndustrialObject](IndustrialObject)
 * [TechObject](TechObject)
