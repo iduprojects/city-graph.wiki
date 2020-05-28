@@ -26,6 +26,8 @@
 | [CadastreNumber](CadastreNumber)| hasCadastralNumber| Кадастровый номер| 
 | boolean| hasFailureStatus | Является ли сооружение аварийным|
 
+## Схема:
+
 ![](https://github.com/iduprojects/city-graph/blob/master/doc/img/building_ind.png)
 
 ![](https://github.com/iduprojects/city-graph/blob/master/doc/img/building.png)
