@@ -8,7 +8,7 @@
     * [PetrolFillingStation](PetrolFillingStation) - Бензозаправочная станция.
     * [AutogasFillingStation](AutogasFillingStation) - Газозаправочная станция.
     * [ChargingStation](ChargingStation) - Электрозаправка.
-    * [MetroEntranceHall](MetroEntranceHall) - Наземный вестибюль станции метро.
+  * [MetroEntranceHall](MetroEntranceHall) - Наземный вестибюль станции метро.
   * [Stop](Stop) - Остановка общественного транспорта.
   * [TrafficLight](TrafficLight) - Светофор.
 * [TransportationComplex](TransportationComplex) - Транспортный комплекс
