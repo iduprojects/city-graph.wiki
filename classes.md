@@ -12,6 +12,7 @@ B
 C
 * [CadasterRegister](CadasterRegister)**
 * [CapitalConstruction](CapitalConstruction)
+* [Cemetery](Cemetery)**
 * [Country](Country)**
 * [CulturalObject](CulturalObject)
 * [CommercialObject](CommercialObject)
