@@ -74,7 +74,7 @@ S
 * [SocialObject](SocialObject)
 * [StreetFurniture](StreetFurniture)**
 * [SportsObject](SportsObject)
-* [School](School)
+* [School](School)**
 
 T
 * [TemporalBuilding](TemporalBuilding)
