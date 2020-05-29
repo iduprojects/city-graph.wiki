@@ -5,7 +5,7 @@
 |Тип | Имя | Описание |
 | ------------- | ------------- | ------------- |
 | String| hasTitle| Название станции|  
-| String| hasStationColour| Цвет линии метро|  
+| String| hasMetroColour| Цвет линии метро|  
 | String| hasWebsite| Сайт|  
 | Integer| hasFloors| Количество этажей|  
 | String| hasAddress| Адрес|  
