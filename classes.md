@@ -67,7 +67,7 @@ P
 
 R
 * [Region](Region)**
-* [ReligiousObject](ReligiousObject)
+* [ReligiousObject](ReligiousObject)**
 
 S
 * [SmallArchitecture](SmallArchitecture)**
