@@ -45,7 +45,7 @@ M
 * [MovableObject](MovableObject)**
 * [Municipality](Municipality)**
 * [MedicalObject](MedicalObject)
-* [MetroEntranceHall](MetroEntranceHall)
+* [MetroEntranceHall](MetroEntranceHall)**
 
 N
 * [NatureObject](NatureObject)
@@ -55,11 +55,11 @@ O
 * [Organization](Organization)**
 * [OKATO](OKATO)**
 * [ОКТМО](ОКТМО)**
-* [OutpatientClinic](OutpatientClinic)
+* [OutpatientClinic](OutpatientClinic)**
 
 P
 * [PointObject](PointObject)**
-* [Preschool](Preschool)
+* [Preschool](Preschool)**
 * [Person](Person)
 * [PublicObject](PublicObject)
 * [PetrolFillingStation](PetrolFillingStation)
