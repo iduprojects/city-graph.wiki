@@ -16,7 +16,7 @@ C
 * [Country](Country)**
 * [CulturalObject](CulturalObject)
 * [CommercialObject](CommercialObject)
-* [Crosswalk](Crosswalk)
+* [Crosswalk](Crosswalk)**
 
 D
 * [District](District)**
@@ -64,6 +64,7 @@ P
 * [Person](Person)
 * [PublicObject](PublicObject)
 * [PetrolFillingStation](PetrolFillingStation)
+* [Playgrounds](Playgrounds)**
 * [PT_Route](PT_Route)**
 
 R
