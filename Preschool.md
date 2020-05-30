@@ -3,18 +3,13 @@
 ## Атрибуты:
 
 |Тип | Имя | Описание |
-| ------------- | ------------- | ------------- |
-| String| hasAddress | Адрес|  
-| Integer| hasHeight| Высота здания|  
-| Integer| hasFloors| Количество этажей|  
-| [BuildingSeries](BuildingSeries)| hasBuildingSeries| Серия здания|  
+| ------------- | ------------- | ------------- | 
 | String| hasBuildingMaterial| Материал из которого построено здание|  
 | String| hasTitle| Название детского сада|  
-| String| hasWebsite| Веб-сайт|  
-| String| hasAmenity| Класс объекта|  
-| String| hasBuildingPart| Этот атрибут обозначает часть здания имеющее отличную высоту и/или число этажей от остального здания|  
+| String| hasWebsite| Веб-сайт детского сада|  
+| String| hasAmenity| Тип детского сада|  
 | String| hasBuildingParts| Используется для описания того, как здание делится на части с различными атрибутами|  
-| String| hasDesignedModifed| Какие изменения были внесены в структуру здания при ремонте|  
+| String| hasDesignedModifed| Какие изменения были внесены в дизайн здания при ремонте|  
 | [BuildingSeries](BuildingSeries)| desighCodeSPb| Тип здания по классификации Санкт-Петербурга|  
 
 ## Проблемы
