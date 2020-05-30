@@ -4,14 +4,12 @@
 
 |Тип | Имя | Описание |
 | ------------- | ------------- | ------------- |
-| String| hasTitle| Название станции|  
-| String| hasMetroColour| Цвет линии метро|  
-| String| hasWebsite| Сайт|  
-| Integer| hasFloors| Количество этажей|  
-| String| hasAddress| Адрес|  
-| String| hasOpeningHours| Часы работы| 
-| Integer| hasMetroCode| Внутренняя классификация метро|
-| String| hasConditionsForWheel| Условия для граждан на колёсах (коляски, велосипеды и т.д.)| 
+| String| hasTitle| Название станции метро|  
+| String| hasMetroColour| Цвет линии станции метро|  
+| String| hasWebsite| Сайт или страничка станции метро|  
+| String| hasOpeningHours| Часы работы станции метро| 
+| Integer| hasMetroCode| Код по внутренней классификации метро|
+| String| hasConditionsForWheel| Условия для маломобильных граждан| 
 
 ## Проблемы
 
