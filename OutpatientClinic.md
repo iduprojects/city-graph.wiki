@@ -4,22 +4,17 @@
 
 |Тип | Имя | Описание |
 | ------------- | ------------- | ------------- |
-| String| hasAddress| Адрес|  
-| Integer| hasFloors| Количество этажей|  
-| String| hasTitle| Название|  
-| String| hasAmenity| Класс ОСМ|  
-| [BuildingSeries](BuildingSeries)| hasBuildingSeries| Серия здания|  
-| String| hasPostcode| Почта|  
+| String| hasTitle| Название поликлиники|  
+| String| hasAmenity| Тип медицинского учреждения|  
+| String| hasPostcode| Почтовый индекс поликлиники|  
 | String| hasSpeciality| Специализация поликлиники|  
-| Integer| hasHeight| Высота|  
-| [BuildingSeries](BuildingSeries)| designCodeSPb| Классификация здания по Санкт-Петербургу|  
-| String| hasBuildingMaterial| Материал здания|  
-| String| hasOpeningHours| Часы приёмы|  
-| String| hasPhoneNumber| Номер телефона|  
-| String| hasBuildingPart| Части здания с различиями в высоте или этажности|  
+| [BuildingSeries](BuildingSeries)| designCodeSPb| Дизайн здания по классификации Санкт-Петербурга|  
+| String| hasBuildingMaterial| Материал из которого построено здание|  
+| String| hasOpeningHours| Часы приёма поликлиники|  
+| String| hasPhoneNumber| Номер телефона поликлиники|  
 | String| hasBuildingParts| Деление здания на части|  
-| String| hasWebsite| Сайт или электронная почти|  
-| Boolean| hasProvidedForChild| Наличие отделения для детей|  
+| String| hasWebsite| Сайт или электронная почта поликлиники|  
+| Boolean| hasProvidedForChild| Наличие детского отделения|  
 | Boolean| hasEmergency| Наличие скорой помощи|  
 
 ## Проблемы
