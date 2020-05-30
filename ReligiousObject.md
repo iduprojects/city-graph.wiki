@@ -4,23 +4,19 @@
 
 |Тип | Имя | Описание |
 | ------------- | ------------- | ------------- |
-| String| hasAddress| Адрес|
-| String| hasReligion| Религия|
-| String| hasDenomination| Конфессия|
-| Integer| hasFloors| Количество этажей|
-| String| hasTitle| Название|
+| String| hasReligion| Религия к которой относится данный религиозный объект|
+| String| hasDenomination| Конфессия к которой относится данный религиозный объект|
+| String| hasTitle| Название религиозного объекта|
 | String| hasReligiousBuildingType| Тип религиозного здания|
-| String| hasWebsite| Вебсайт или электронная почта|
-| String| hasPostcode| Почта|
-| String| hasOpeningHours| Часы работы|
-| Integer| hasHeight| Высота|
+| String| hasWebsite| Вебсайт или электронная почта религиозного объекта|
+| String| hasPostcode| Почтовый индекс религиозного объекта|
+| String| hasOpeningHours| Часы службы религиозного объекта|
 | String| hasSecondTitle| Второе название|
 | String| hasBuildingParts| Деление здания на части|
 | String| hasBuildingPart| Части здания с отличающейся высотой|
-| String| hasPhoneNumber| Номер телефона|
+| String| hasPhoneNumber| Номер телефона религиозного объекта|
 | String| hasArchitectureType| Тип архитектуры|
-| String| hasConditionsForWheel| Имеет условия для колясок|
-| Integer| hasYearConstruct| Дата постройки|
+| String| hasConditionsForWheel| Имеет условия для маломобильных граждан|
 | String| hasBuildingMaterial| Материал из которого построено здание|
 | String| hasTourismPlace| Как это место относится к туризму|
 
