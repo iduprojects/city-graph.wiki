@@ -32,7 +32,7 @@ G
 * [Group](Group)
 
 H
-* [Hospital](Hospital)
+* [Hospital](Hospital)**
 
 I
 * [IndustrialObject](IndustrialObject)
