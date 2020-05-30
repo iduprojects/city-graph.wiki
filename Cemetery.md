@@ -4,14 +4,13 @@
 
 |Тип | Имя | Описание |
 | ------------- | ------------- | ------------- |
-| String| hasAddress| Адрес|
-| String| hasTitle| Название|
-| String| hasReligion| Религия|
-| String| hasDenomination| Конфессия|
-| String| hasOpeningHours| Часы работы|
-| String| hasWebsite| Вебсайт или электронная почта|
-| String| hasPostcode| Почта|
-| String| hasPhoneNumber| Номер телефона|
+| String| hasTitle| Название кладбища|
+| String| hasReligion| Вид кладбища по религиозному признаку|
+| String| hasDenomination| Вид кладбища по конфессиональному признаку|
+| String| hasOpeningHours| Часы работы кладбища|
+| String| hasWebsite| Вебсайт или электронная почта кладбища|
+| String| hasPostcode| Почтовый индекс кладбища|
+| String| hasPhoneNumber| Номер телефона кладбища|
 
 ## Проблемы
 
