@@ -9,7 +9,7 @@
 | String| hasDenomination| Конфессия|
 | Integer| hasFloors| Количество этажей|
 | String| hasTitle| Название|
-| String| hasBuildingType| Тип здания|
+| String| hasReligiousBuildingType| Тип религиозного здания|
 | String| hasWebsite| Вебсайт или электронная почта|
 | String| hasPostcode| Почта|
 | String| hasOpeningHours| Часы работы|
