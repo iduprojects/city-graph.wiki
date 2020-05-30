@@ -4,10 +4,10 @@
 
 |Тип | Имя | Описание |
 | ------------- | ------------- | ------------- |
-| String| hasTitle| Название|  
+| String| hasTitle| Название детской площадки|  
 | String| hasPlaygroundInventory| Игровой инвентарь| 
-| String| hasSurfaceType| Покрытие| 
-| String| hasAccess | Тип доступа (private, permissive, destination)|
+| String| hasSurfaceType| Покрытие детской площадки| 
+| String| hasAccess | Тип доступа к площадке(private, permissive, destination)|
 | [Agent](Agent)| hasManagingOrganization| Управляющая компания|
 
 ## Проблемы
