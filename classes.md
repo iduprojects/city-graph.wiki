@@ -9,7 +9,7 @@ B
 * [Block](Block)**
 * [BuildingSeries](BuildingSeries)**
 * [Building](Building)**
-* [Bus](Bus)**
+* [Bus](Bus)*
 * [Bench](Bench)*
 
 C
@@ -76,7 +76,7 @@ O
 P
 * [PointObject](PointObject)**
 * [Preschool](Preschool)**
-* [Person](Person)
+* [Person](Person)*
 * [PublicObject](PublicObject)*
 * [PetrolFillingStation](PetrolFillingStation)*
 * [Playground](Playground)**
@@ -101,7 +101,6 @@ S
 
 T
 * [TemporalBuilding](TemporalBuilding)*
-* [TechObject](TechObject)
 * [TransportationObject](TransportationObject)**
 * [Timetable](Timetable)**
 * [TruckVehicle](TruckVehicle)*
