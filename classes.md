@@ -42,6 +42,7 @@ G
 * [Group](Group)*
 * [GreenObject](GreenObject)*
 * [GovernmentAuthority](GovernmentAuthority)*
+* [Green](Green)
 
 H
 * [Hospital](Hospital)**
@@ -112,7 +113,6 @@ T
 * [TruckVehicle](TruckVehicle)*
 * [Tram](Tram)*
 * [TrolleyBus](TrolleyBus)*
-* [Tree](Tree)*
 * [Terminal](Terminal)*
 
 W
