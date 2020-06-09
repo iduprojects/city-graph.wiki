@@ -1,7 +1,6 @@
 A
 
 * [Address](Address)*
-* [ApartmentType](ApartmentType)**?
 * [AdministrativeUnit](AdministrativeUnit)**
 * [AreaObject](AreaObject)**
 * [AchitectureElement](AchitectureElement)*
