@@ -4,6 +4,7 @@ A
 * [AdministrativeUnit](AdministrativeUnit)**
 * [AreaObject](AreaObject)**
 * [AchitectureElement](AchitectureElement)*
+* [Action](Action)*
 
 B
 * [Block](Block)**
@@ -31,6 +32,7 @@ D
 E
 * [EducationalObject](EducationalObject)*
 * [Eatery](Eatery)*
+* [Event](Event)*
 
 F
 * [FederalOkrug](FederalOkrug)**
@@ -83,12 +85,15 @@ P
 * [Playground](Playground)**
 * [PT_Route](PT_Route)**
 * [PublicHome](PublicHome)*
+* [Position](Position)*
+* [Procedure](Procedure)*
 
 R
 * [Region](Region)**
 * [ReligiousObject](ReligiousObject)**
 * [RetailStore](RetailStore)*
 * [RetailHub](RetailHub)*
+* [Reference](Reference)* (не добавляй расписание и Route)
 
 S
 * [SmallArchitecture](SmallArchitecture)**
