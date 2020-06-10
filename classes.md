@@ -15,11 +15,11 @@ B
 
 C
 * [CadasterRegister](CadasterRegister)**
-* [CapitalConstruction](CapitalConstruction)*
+* [CapitalConstruction](CapitalConstruction)**
 * [Cemetery](Cemetery)**
 * [Country](Country)**
-* [CulturalObject](CulturalObject)*
-* [CommercialObject](CommercialObject)*
+* [CulturalObject](CulturalObject)**
+* [CommercialObject](CommercialObject)**
 * [Crosswalk](Crosswalk)**
 * [CarVehicle](CarVehicle)**
 * [Component](Component)*
@@ -30,26 +30,26 @@ D
 * [Document](Document)** (описать свойства hasDocument)
 
 E
-* [EducationalObject](EducationalObject)*
-* [Eatery](Eatery)*
+* [EducationalObject](EducationalObject)**
+* [Eatery](Eatery)**
 * [Event](Event)*
 
 F
 * [FederalOkrug](FederalOkrug)**
 
 G
-* [Garage](Garage)*
-* [Group](Group)*
-* [GreenObject](GreenObject)*
-* [GovernmentAuthority](GovernmentAuthority)*
+* [Garage](Garage)**
+* [Group](Group)**
+* [GreenObject](GreenObject)**
+* [GovernmentAuthority](GovernmentAuthority)**
 * [Green](Green)
 
 H
 * [Hospital](Hospital)**
-* [HelthFacility](HelthFacility)*
+* [HelthFacility](HelthFacility)**
 
 I
-* [IndustrialObject](IndustrialObject)*
+* [IndustrialObject](IndustrialObject)**
 
 L
 * [Land](Land)**
@@ -59,12 +59,12 @@ M
 * [MajorRenovation](MajorRenovation)**
 * [MovableObject](MovableObject)**
 * [Municipality](Municipality)**
-* [MedicalObject](MedicalObject)*
+* [MedicalObject](MedicalObject)**
 * [MetroEntranceHall](MetroEntranceHall)**
-* [Motorcycle](Motorcycle)*
-* [MilitaryObject](MilitaryObject)*
-* [Museum](Museum)*
-* [Memorial](Memorial)*
+* [Motorcycle](Motorcycle)**
+* [MilitaryObject](MilitaryObject)**
+* [Museum](Museum)**
+* [Memorial](Memorial)**
 
 N
 * [NatureObject](NatureObject)*
