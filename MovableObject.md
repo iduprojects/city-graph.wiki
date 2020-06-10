@@ -16,5 +16,6 @@
 |Тип | Имя | Описание |
 | ------------- | ------------- | ------------- |
 | String| hasModelName| Может включать марку и модель ТС, а также иные слова при необходимости. Нет ограничений на длину имени.| 
+| DataTime | hasYearProduction | Год производства транспортного средства |
 | String| hasLicensePlate| зарегистрированный номер транспортного средства| 
 | String| hasVin| VIN номер ТС. Используется только для некоторых ТС: [CarVehicle](CarVehicle), [TruckVehicle](TruckVehicle), [MotorCycle](MotorCycle)| 
