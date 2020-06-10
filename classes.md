@@ -10,8 +10,8 @@ B
 * [Block](Block)**
 * [BuildingSeries](BuildingSeries)**
 * [Building](Building)**
-* [Bus](Bus)*
-* [Bench](Bench)*
+* [Bus](Bus)**
+* [Bench](Bench)**
 
 C
 * [CadasterRegister](CadasterRegister)**
