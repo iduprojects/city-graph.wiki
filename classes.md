@@ -102,7 +102,7 @@ S
 * [StreetFurniture](StreetFurniture)*
 * [SportsObject](SportsObject)*
 * [School](School)**
-* [Street](Street)*
+* [Street](Street)**
 * [SmallArchitecrure](SmallArchitecrure)*
 * [SocialGroup](SocialGroup) * (тут надо также перечислить все индивиды - вроде они есть уже в драйве)
 
