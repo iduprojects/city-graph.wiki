@@ -3,7 +3,7 @@
 ## Подклассы:
 * [Pharmacy](Pharmacy) - Аптека
 * [VeterinatyHospital](VeterinatyHospital) - Ветеринарная клиника
-* [HealthFacility](HealthFacility) - Медицинское учреждение
+* [HelthFacility](HealthFacility) - Медицинское учреждение
   * [Hospital](Hospital) - Больница
   * [MedicalEduInstitution](MedicalEduInstitution) - Медицинское учебное заведение
   * [NII](NII) - Научно-исследовательский институт
