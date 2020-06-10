@@ -1,45 +1,45 @@
 Является подклассом [Agent](Agent).
 
 ## Подклассы:
-* GovernmentAuthority - Государственная организация.
-  * StateOrganization - Бюджетное учреждение.
-    * University_Organization - Администрация Университета.
-    * GUPREP - ГУПРЭП (Государственное Унитарное Производственное Ремонтно-Эксплуатационное Предприятие).
-  * GovCorporation - Госкорпорация.
-  * KU_State - Казенное учреждение.
-  * GovernmentBody - Орган власти.
-    * MunicipalGov - Муниципальный орган власти.
-      * MunAdministration - Муниципальная администрация.
-      * MunDepSovet - Совет муниципальных депутатов.
-    * RegionalGov - Региональный орган власти.
-      * RegionalAdministration - Администрация субъекта РФ.
-      * RegionalParliament - Парламент субъекта РФ.
-      * RegionalMinistry - Региональный исполнительный орган власти. 
-    * FederalGov - Федеральный орган власти.
-      * FederalGovernment - Правительство РФ.
-      * FederalAgency - Федеральное агенство.
-      * FederalMinistry - Федеральное министерство.
-      * President - Президент.
-        * PresidentAdministration - Администрация Президента.
-        * PresidentHumanRightsSovet - Совет по правам человека при президенте РФ.
-  * ProsecutorOffice - Прокуратура.
-  * CentralBank - Центральный банк.
-* CommercialOrganization - Коммерческая организация.
-  * Organization_ZAO - ЗАО (закрытое акционерное общество).
-  * Organization_IP - ИП (индивидуальное предприятие).
-  * Organization_OAO - ОАО (открытое акционерное общество).
-  * Organization_OOO - ООО (общество с ограниченной ответственностью).
-* NonProfitOrganization - Некоммерческая организация.
-  * AutonomousOrganization - АНО (автономная некоммерческая организация).
-  * CharityFoundation - Благотворительный фонд.
-  * GK - ЖК (жилищный кооператив).
-  * GKS - ЖКС (ЖилКомСервис).
-  * GSK - ЖСК (жилищно-строительный кооператив).
-  * PublicNotRegistered - Незарегистрированная общественная организация.
-  * NonProfitAssociation - Некоммерческая ассоциация.
-  * NonProfitFoundation - Некоммерческий фонд.
-  * NonProfitPartnership - Некоммерческое партнерство.
-  * PublicOrganization - Общественная организация.
-  * TSG - ТСЖ (товарищество собственников жилья).
-  * TSN - ТСН (товарищество собственников недвижимости).
-  * UK - УК (управляющая компания).
+* [GovernmentAuthority](GovernmentAuthority) - Государственная организация.
+  * [StateOrganization](StateOrganization) - Бюджетное учреждение.
+    * [University_Organization](University_Organization) - Администрация Университета.
+    * [GUPREP](GUPREP) - ГУПРЭП (Государственное Унитарное Производственное Ремонтно-Эксплуатационное Предприятие).
+  * [GovCorporation](GovCorporation) - Госкорпорация.
+  * [KU_State](KU_State) - Казенное учреждение.
+  * [GovernmentBody](GovernmentBody) - Орган власти.
+    * [MunicipalGov](MunicipalGov) - Муниципальный орган власти.
+      * [MunAdministration](MunAdministration) - Муниципальная администрация.
+      * [MunDepSovet](MunDepSovet) - Совет муниципальных депутатов.
+    * [RegionalGov](RegionalGov) - Региональный орган власти.
+      * [RegionalAdministration](RegionalAdministration) - Администрация субъекта РФ.
+      * [RegionalParliament](RegionalParliament) - Парламент субъекта РФ.
+      * [RegionalMinistry](RegionalMinistry) - Региональный исполнительный орган власти. 
+    * [FederalGov](FederalGov) - Федеральный орган власти.
+      * [FederalGovernment](FederalGovernment) - Правительство РФ.
+      * [FederalAgency](FederalAgency) - Федеральное агенство.
+      * [FederalMinistry](FederalMinistry)- Федеральное министерство.
+      * [President](President) - Президент.
+        * [PresidentAdministration](PresidentAdministration)- Администрация Президента.
+        * [PresidentHumanRightsSovet](PresidentHumanRightsSovet) - Совет по правам человека при президенте РФ.
+  * [ProsecutorOffice](ProsecutorOffice) - Прокуратура.
+  * [CentralBank](CentralBank) - Центральный банк.
+* [CommercialOrganization](CommercialOrganization) - Коммерческая организация.
+  * [Organization_ZAO](Organization_ZAO) - ЗАО (закрытое акционерное общество).
+  * [Organization_IP](Organization_IP) - ИП (индивидуальное предприятие).
+  * [Organization_OAO](Organization_OAO) - ОАО (открытое акционерное общество).
+  * [Organization_OOO](Organization_OOO) - ООО (общество с ограниченной ответственностью).
+* [NonProfitOrganization](NonProfitOrganization) - Некоммерческая организация.
+  * [AutonomousOrganization](AutonomousOrganization) - АНО (автономная некоммерческая организация).
+  * [CharityFoundation](CharityFoundation) - Благотворительный фонд.
+  * [GK](GK) - ЖК (жилищный кооператив).
+  * [GKS](GKS) - ЖКС (ЖилКомСервис).
+  * [GSK](GSK) - ЖСК (жилищно-строительный кооператив).
+  * [PublicNotRegistered](PublicNotRegistered) - Незарегистрированная общественная организация.
+  * [NonProfitAssociation](NonProfitAssociation) - Некоммерческая ассоциация.
+  * [NonProfitFoundation](NonProfitFoundation) - Некоммерческий фонд.
+  * [NonProfitPartnership](NonProfitPartnership) - Некоммерческое партнерство.
+  * [PublicOrganization](PublicOrganization) - Общественная организация.
+  * [TSG](TSG) - ТСЖ (товарищество собственников жилья).
+  * [TSN](TSN) - ТСН (товарищество собственников недвижимости).
+  * [UK](UK) - УК (управляющая компания).
