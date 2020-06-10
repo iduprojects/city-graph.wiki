@@ -21,9 +21,9 @@ C
 * [CulturalObject](CulturalObject)*
 * [CommercialObject](CommercialObject)*
 * [Crosswalk](Crosswalk)**
-* [CarVehicle](CarVehicle)*
+* [CarVehicle](CarVehicle)**
 * [Component](Component)*
-* [CommercialOrganization](CommercialOrganization)*
+* [CommercialOrganization](CommercialOrganization)**
 
 D
 * [District](District)**
