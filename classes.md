@@ -1,6 +1,6 @@
 A
 
-* [Address](Address)*
+* [Address](Address)**
 * [AdministrativeUnit](AdministrativeUnit)**
 * [AreaObject](AreaObject)**
 * [AchitectureElement](AchitectureElement)*
