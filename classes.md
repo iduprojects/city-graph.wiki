@@ -27,7 +27,7 @@ C
 
 D
 * [District](District)**
-* [Document](Document)* (описать свойства hasDocument)
+* [Document](Document)** (описать свойства hasDocument)
 
 E
 * [EducationalObject](EducationalObject)*
