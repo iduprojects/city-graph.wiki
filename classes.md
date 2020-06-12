@@ -4,7 +4,7 @@ A
 * [AdministrativeUnit](AdministrativeUnit)**
 * [AreaObject](AreaObject)**
 * [AchitectureElement](AchitectureElement)*?
-* [Action](Action)*
+* [Action](Action)**
 
 B
 * [Block](Block)**
@@ -22,7 +22,7 @@ C
 * [CommercialObject](CommercialObject)**
 * [Crosswalk](Crosswalk)**
 * [CarVehicle](CarVehicle)**
-* [Component](Component)*
+* [Component](Component)**
 * [CommercialOrganization](CommercialOrganization)**
 
 D
@@ -69,7 +69,7 @@ M
 N
 * [NatureObject](NatureObject)*
 * [NetObject](NetObject)**
-* [NonProfitOrganization](NonProfitOrganization)*
+* [NonProfitOrganization](NonProfitOrganization)**
 
 O
 * [Organization](Organization)**
