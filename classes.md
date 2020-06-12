@@ -67,7 +67,7 @@ M
 * [Memorial](Memorial)**
 
 N
-* [NatureObject](NatureObject)*
+* [NatureObject](NatureObject)**
 * [NetObject](NetObject)**
 * [NonProfitOrganization](NonProfitOrganization)**
 
