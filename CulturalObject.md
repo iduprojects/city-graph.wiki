@@ -8,8 +8,8 @@
 * [Club](Club) - Клуб.
 * [ConcertHall](ConcertHall) - Концертный зал.
 * [Museum](Museum) - Музей.
-* * [MemorialPlaque](MemorialPlaque) - Мемориальная доска.
-* * [AparrtmentMuseum](AparrtmentMuseum) - Музей-квартира.
+  * [MemorialPlaque](MemorialPlaque) - Мемориальная доска.
+  * [AparrtmentMuseum](AparrtmentMuseum) - Музей-квартира.
 * [Memorial](Memorial) - Памятник.
-* * [Monument](Monument) - Монумент
+  * [Monument](Monument) - Монумент
 * [Theatre](Theatre) - Театр.
