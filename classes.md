@@ -22,7 +22,7 @@ C
 * [CommercialObject](CommercialObject)**
 * [Crosswalk](Crosswalk)**
 * [CarVehicle](CarVehicle)**
-* [Component](Component)**
+* [Component](Component)*
 * [CommercialOrganization](CommercialOrganization)**
 
 D
@@ -80,31 +80,31 @@ O
 P
 * [PointObject](PointObject)**
 * [Preschool](Preschool)**
-* [Person](Person)*
-* [PublicObject](PublicObject)*
-* [PetrolFillingStation](PetrolFillingStation)*
+* [Person](Person)**
+* [PublicObject](PublicObject)**
+* [PetrolFillingStation](PetrolFillingStation)**
 * [Playground](Playground)**
 * [PT_Route](PT_Route)**
-* [PublicHome](PublicHome)*
-* [Position](Position)*
+* [PublicHome](PublicHome)**
+* [Position](Position)**
 * [Procedure](Procedure)*
 
 R
 * [Region](Region)**
 * [ReligiousObject](ReligiousObject)**
-* [RetailStore](RetailStore)*
-* [RetailHub](RetailHub)*
-* [Reference](Reference)* (не добавляй расписание и Route)
+* [RetailStore](RetailStore)**
+* [RetailHub](RetailHub)**
+* [Reference](Reference)** (не добавляй расписание и Route)
 
 S
 * [SmallArchitecture](SmallArchitecture)**
-* [SocialObject](SocialObject)*
-* [StreetFurniture](StreetFurniture)*
-* [SportsObject](SportsObject)*
+* [SocialObject](SocialObject)**
+* [StreetFurniture](StreetFurniture)**
+* [SportsObject](SportsObject)**
 * [School](School)**
 * [Street](Street)**
 * [SmallArchitecrure](SmallArchitecrure)*?
-* [SocialGroup](SocialGroup) * (тут надо также перечислить все индивиды - вроде они есть уже в драйве)
+* [SocialGroup](SocialGroup) ** (тут надо также перечислить все индивиды - вроде они есть уже в драйве)
 
 T
 * [TemporalBuilding](TemporalBuilding)*
