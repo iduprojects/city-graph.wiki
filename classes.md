@@ -107,14 +107,14 @@ S
 * [SocialGroup](SocialGroup) ** (тут надо также перечислить все индивиды - вроде они есть уже в драйве)
 
 T
-* [TemporalBuilding](TemporalBuilding)*
+* [TemporalBuilding](TemporalBuilding)**
 * [TransportationObject](TransportationObject)**
 * [Timetable](Timetable)**
-* [TruckVehicle](TruckVehicle)*
-* [Tram](Tram)*
-* [TrolleyBus](TrolleyBus)*
-* [Terminal](Terminal)*
+* [TruckVehicle](TruckVehicle)**
+* [Tram](Tram)**
+* [TrolleyBus](TrolleyBus)**
+* [Terminal](Terminal)**
 
 W
 * [WorkType](WorkType)**
-* [WaterObject](WaterObject)*
+* [WaterObject](WaterObject)**
