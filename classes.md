@@ -18,7 +18,7 @@ C
 * [CapitalConstruction](CapitalConstruction)**
 * [Cemetery](Cemetery)**
 * [Country](Country)**
-* [CulturalObject](CulturalObject)**
+* [CulturalObject](CulturalObject)*
 * [CommercialObject](CommercialObject)**
 * [Crosswalk](Crosswalk)**
 * [CarVehicle](CarVehicle)**
