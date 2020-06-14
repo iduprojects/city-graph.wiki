@@ -18,7 +18,7 @@
     * [v_motorway](v_motorway) - Автомобильная.
     * [v_pedestrian](v_pedestrian) - Пешеходная.
   * [Track](Track) - Дорожка.
-  * [Railway](Railway) - железная дорога.
+  * [Railway](Railway) - Железная дорога.
   * [Pedestrian](Pedestrian) - Пешеходная зона.
   * [Square](Square) - Площадь.
 * [TrafficArea](TrafficArea) - Проезжая часть.
