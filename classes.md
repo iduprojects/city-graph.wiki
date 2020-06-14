@@ -4,7 +4,7 @@ A
 * [AdministrativeUnit](AdministrativeUnit)**
 * [AreaObject](AreaObject)**
 * [AchitectureElement](AchitectureElement)*?
-* [Action](Action)**
+* [Action](Action)*
 
 B
 * [Block](Block)**
