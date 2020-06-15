@@ -1,9 +1,148 @@
 Подклассы:
 
-* LivingObject - Жилой объект.
-* OtherFunctionalCityObject - Иной функциональный объект.
-* NatureObject - Природный объект.
-* IndustrialObject - Промышленный объект.
-* SocialObject - Социальный объект.
-* TechObjects - Техника.
-* TransportationObject - Элемент транспортной инфраструктуры.
+* [MilitaryObject](MilitaryObject) - Военный объект
+  * [MillitaryEducation](MillitaryEducation) - Военный учебный объект
+  * [Barracks](Barracks) - Казармы
+* [LivingObject](LivingObject) - Жилой объект.
+  * [TallMultyApt](TallMultyApt) - высотное жилое строение
+  * [Apartment](Apartment) - квартира
+  * [MultyAptHouse](MultyAptHouse) - многоквартирный дом
+  * [Townhouse](Townhouse) - таунхаус
+  * [House](House) - частный дом
+* [NatureObject](NatureObject) - Природный объект.
+  * [WaterObject](WaterObject) - Водный объект
+    * [Lake](Lake) - Озеро
+    * [Pond](Pond) - Пруд
+    * [River](River) - Река
+  * [GreenObject](GreenObject) - Зелёный объект
+    * [Park](Park) - Парк
+    * [Green](Green) - Зелёное насаждение
+      * [Tree](Tree) - Дерево
+      * [Bush](Bush) - Куст
+* [IndustrialObject](IndustrialObject) - Промышленный объект.
+  * [Fabric](Fabric) - Завод
+  * [EnergeticObject](EnergeticObject) - Энергетический объект
+* [SocialObject](SocialObject) - Социальный объект.
+  * [ReligiousObject](ReligiousObject) - Религиозный объект
+  * [CommercialObject](CommercialObject) - Коммерческий объект
+    * [Hotel](Hotel) - Гостиницы
+      * [GuestHouse](GuestHouse) - Гостевой дом 
+      * [Hostel](Hostel) - Хостел
+    * [BusinessHub](BusinessHub) - Деловой центр 
+      * [BusinessCentre](BusinessCentre) - Бизнес-центр
+    * [RetailStore](RetailStore) - Магазин
+      * [Hypermarket](Hypermarket) - Гипермаркет
+      * [GiftStore](GiftStore) - Магазин подарков
+      * [GroceryStore](GroceryStore) - Продуктовый магазин
+      * [MultifunctionalStore](MultifunctionalStore) - Супермаркет
+    * [Eatery](Eatery) - Общепит
+      * [Bar](Bar) - Бар
+      * [Cafe](Cafe) - Кафе
+      * [Restaurant](Restaurant) - Ресторан
+    * [Market](Market) - Рынок
+    * [RetailHub](RetailHub) - Торговый центр
+      * [OutletCenter](OutletCenter) - Аутлет-центр
+      * [ShoppingEntertainmentMall](ShoppingEntertainmentMall) - Торгово-развлекательный комплекс
+      * [ShoppingEntertainmentCentre](ShoppingEntertainmentCentre) - Торгово-развлекательный центр
+  * [CulturalObject](CulturalObject) - Культурный объект 
+    * [Bowling](Bowling) - Боулинг.
+    * [ExibitionHall](ExibitionHall)
+    * [Cinema](Cinema) - Кинотеатр.
+    * [Club](Club) - Клуб.
+    * [ConcertHall](ConcertHall) - Концертный зал.
+    * [Museum](Museum) - Музей.
+      * [MemorialPlaque](MemorialPlaque) - Мемориальная доска.
+      * [AparrtmentMuseum](AparrtmentMuseum) - Музей-квартира.
+    * [Memorial](Memorial) - Памятник.
+      * [Monument](Monument) - Монумент
+    * [Theatre](Theatre) - Театр.
+  * [MedicalObject](MedicalObject) - Медицинский объект
+    * [Pharmacy](Pharmacy) - Аптека
+    * [VeterinatyHospital](VeterinatyHospital) - Ветеринарная клиника
+    * [HelthFacility](HelthFacility) - Медицинское учреждение
+      * [Hospital](Hospital) - Больница
+      * [MedicalEduInstitution](MedicalEduInstitution) - Медицинское учебное заведение
+      * [NII](NII) - Научно-исследовательский институт
+      * [OutpatientClinic](OutpatientClinic) - Поликлиника
+      * [TraumaCenter](TraumaCenter) - Травмпункт
+  * [EducationalObject](EducationalObject) - Образовательный объект
+    * [Library](Library) - Библиотека
+    * [Gymnasium](Gymnasium) - Гимназия
+    * [Preschool](Preschool) - Детский сад
+    * [HouseYouthCreativity](HouseYouthCreativity) - Дом детско-юношеского творчества
+    * [Institute](Institute) - Институт
+    * [College](College) - Колледж
+    * [SportsClass](SportsClass) - Спортивная секция
+    * [CreativeClass](CreativeClass) - Творческий кружок
+    * [University](University) - Университет
+    * [SecondarySchool](SecondarySchool) - Училище
+    * [School](School) - Школа
+  * [PublicObject](PublicObject) - Общественный объект
+    * [AdministrativeBuilding](AdministrativeBuilding) - Административное здание
+    * [Bathhouse](Bathhouse) - Баня
+    * [Terminal](Terminal) - Вокзал
+      * [BusStation](BusStation) - Автобусная станция
+      * [AeroStation](AeroStation) - Аэровокзал
+      * [Airport](Airport) - Аэропорт
+      * [RailwayStation](RailwayStation) - Ж/д станция
+      * [RiverStation](RiverStation) - Речной вокзал
+      * [ElectroDepo](ElectroDepo) - Электродепо
+    * [PublicHome](PublicHome) - Дома
+      * [Orphanage](Orphanage) - Детский дом
+      * [HomelessHome](HomelessHome) - Дом временного содержания бездомных
+      * [NursingHome](NursingHome) - Дом престарелых
+    * [Square](Square) - Площадь
+    * [FireStation](FireStation) - Пожарная станция
+    * [PostOffice](PostOffice) - Почта
+    * [CityGarden](CityGarden) - Сад
+    * [SmallGarden](SmallGarden) - Сквер
+    * [Playground](Playground) - детские площадки
+    * [Cemetery](Cemetery) - кладбища
+    * [StreetFurniture](StreetFurniture) - уличная мебель
+      * [Bench](Bench) - скамьи
+      * [VideoCamera](VideoCamera) - Видеокамера
+      * [Fence](Fence) - Забор
+      * [PublicSign](PublicSign) - Знак
+      * [InformationDesk](InformationDesk) - Информационный щит
+        * [AdvertisingDesk](AdvertisingDesk) - Рекламный щит
+      * [Flowerbed](Flowerbed) - Клумба
+      * [BikeParking](BikeParking) - Парковка для велосипедов
+      * [PostBox](PostBox) - Почтовый ящик
+      * [Installation](Installation) - Скульптура
+      * [StreetTable](StreetTable) - Стол
+      * [StreetLamp](StreetLamp) - Уличная лампа
+      * [TrashBin](TrashBin) - Урна
+      * [Fountain](Fountain) - Фонтан
+      * [StreetClock](StreetClock) - Часы
+  * [SportsObject](SportsObject) - Спортивный объект
+    * [TennisClub](TennisClub) - Теннисный клуб
+    * [SportComplex](SportComplex) - Спортивно-оздоровительный комплекс
+    * [OlympicReserveSportSchool](OlympicReserveSportSchool) - Спортивная детско-юношеская школа олимпийского резерва
+    * [RowingClub](RowingClub) - Гребной клуб
+    * [IceArena](IceArena) - Ледовая арена
+    * [Stadium](Stadium) - Стадион
+    * [ChildrenYouthSportSchool](ChildrenYouthSportSchool) - Детско-юношеская спортивная школа
+    * [SwimmingPool](SwimmingPool) - Бассейн
+* [TransportationObject](TransportationObject) - Элемент транспортной инфраструктуры.
+  * [BikeRoad](BikeRoad) - Велосипедная дорожка.
+  * [AuxiliaryTrafficArea](AuxiliaryTrafficArea) - Вспомогательная зона.
+    * [FillingStation](FillingStation) - Заправочная станция.
+      * [PetrolFillingStation](PetrolFillingStation) - Бензозаправочная станция.
+      * [AutogasFillingStation](AutogasFillingStation) - Газозаправочная станция.
+      * [ChargingStation](ChargingStation) - Электрозаправка.
+    * [MetroEntranceHall](MetroEntranceHall) - Наземный вестибюль станции метро.
+    * [Stop](Stop) - Остановка общественного транспорта.
+    * [TrafficLight](TrafficLight) - Светофор.
+  * [TransportationComplex](TransportationComplex) - Транспортный комплекс
+    * [Road](Road) - Дорога.
+      * [v_motorway](v_motorway) - Автомобильная.
+      * [v_pedestrian](v_pedestrian) - Пешеходная.
+    * [Track](Track) - Дорожка.
+    * [Railway](Railway) - Железная дорога.
+    * [Pedestrian](Pedestrian) - Пешеходная зона.
+    * [Square](Square) - Площадь.
+  * [TrafficArea](TrafficArea) - Проезжая часть.
+    * [Crosswalk](Crosswalk) - Пешеходный переход.
+    * [Sidewalk](Sidewalk) - Тротуар.
+  * [PublicVehicle](PublicVehicle) - Пассажирское транспортное средство.
+  * [RoadSign](RoadSign) - Дорожный знак.
