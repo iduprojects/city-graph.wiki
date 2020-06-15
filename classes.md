@@ -4,7 +4,7 @@ A
 * [AdministrativeUnit](AdministrativeUnit)**
 * [AreaObject](AreaObject)**
 * [AchitectureElement](AchitectureElement)*?
-* [Action](Action)*
+* [Action](Action)**
 
 B
 * [Block](Block)**
@@ -18,11 +18,11 @@ C
 * [CapitalConstruction](CapitalConstruction)**
 * [Cemetery](Cemetery)**
 * [Country](Country)**
-* [CulturalObject](CulturalObject)*
+* [CulturalObject](CulturalObject)**
 * [CommercialObject](CommercialObject)**
 * [Crosswalk](Crosswalk)**
 * [CarVehicle](CarVehicle)**
-* [Component](Component)*
+* [Component](Component)**
 * [CommercialOrganization](CommercialOrganization)**
 
 D
@@ -32,7 +32,7 @@ D
 E
 * [EducationalObject](EducationalObject)**
 * [Eatery](Eatery)**
-* [Event](Event)*
+* [Event](Event)**
 
 F
 * [FederalOkrug](FederalOkrug)**
@@ -87,7 +87,7 @@ P
 * [PT_Route](PT_Route)**
 * [PublicHome](PublicHome)**
 * [Position](Position)**
-* [Procedure](Procedure)*
+* [Procedure](Procedure)**
 
 R
 * [Region](Region)**
