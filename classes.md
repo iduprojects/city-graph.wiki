@@ -3,7 +3,6 @@ A
 * [Address](Address)**
 * [AdministrativeUnit](AdministrativeUnit)**
 * [AreaObject](AreaObject)**
-* [AchitectureElement](AchitectureElement)*?
 * [Action](Action)**
 
 B
@@ -103,7 +102,6 @@ S
 * [SportsObject](SportsObject)**
 * [School](School)**
 * [Street](Street)**
-* [SmallArchitecrure](SmallArchitecrure)*?
 * [SocialGroup](SocialGroup) ** (тут надо также перечислить все индивиды - вроде они есть уже в драйве)
 
 T
