@@ -22,9 +22,9 @@
 | boolean| hasCentralHotWater| Наличие центрального горячего водоснабжения| 
 | boolean| hasCentralHeating| Наличие центрального отопления|
 | boolean| hasCentralElectricity| Наличие центрального электроснабжения|
-| Integer| hasInhabitableArea| Площадь жилых помещений| 
-| Integer| hasUninhabitableArea| Площадь нежилых помещений|  
-| Integer| hasCommunalFacilitiesArea| Площадь помещений, входящих в состав общего имущества| 
+| Float| hasInhabitableArea| Площадь жилых помещений| 
+| Float| hasUninhabitableArea| Площадь нежилых помещений|  
+| Float| hasCommunalFacilitiesArea| Площадь помещений, входящих в состав общего имущества| 
 | Integer| hasResidentNumber| Количество проживающих| 
 | [BuildingSeries](BuildingSeries)| hasBuildingSeries | Серия здания, отсылающая на объект одноимённого класса |
 | [SportsObject](SportsObject), [PublicObject](PublicObject)| hasPublicAmenity | Какими элементами благоустройства обладает жилой объект. Данный атрибут отсылает на объект другого класса (например класса “спортивный объект”)|
