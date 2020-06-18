@@ -1,7 +1,7 @@
 Является подклассом [TransportationObject](TransportationObject).
 
 Класс имеет нестандартный для онтологии URI: http://www.opengis.net/citygml/transportation/2.0/TrafficArea         
-Ссылка на документацию: file:///C:/Users/Maksim/Downloads/12-019_OGC_City_Geography_Markup_Language_CityGML_Encoding_Standard.pdf
+Ссылка на документацию: https://www.ogc.org/standards/citygml
 
 Класс Проезжая Часть отражает элементы дороги или дорожного сооружения, предназначенные для движения транспортных средств, а также сопутствующая ей инфраструктура передвижения людей на транспортных средствах и пешеходов.
 Обозначает отношение TransportationComplex к его частям, которые являются зонами движения. Элемент TrafficArea должен содержать ссылку на объект TrafficArea или содержать встроенный объект TrafficArea, но ни то, ни другое.
