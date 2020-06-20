@@ -4,6 +4,8 @@ A
 * [AdministrativeUnit](AdministrativeUnit)**
 * [AreaObject](AreaObject)**
 * [Action](Action)**
+* [AuxiliaryTrafficArea](AuxiliaryTrafficArea)**
+* [AutogasFillingStation](AutogasFillingStation)**
 
 B
 * [Block](Block)**
@@ -11,6 +13,7 @@ B
 * [Building](Building)**
 * [Bus](Bus)**
 * [Bench](Bench)**
+* [BikeRoad](BikeRoad)**
 
 C
 * [CadasterRegister](CadasterRegister)**
@@ -23,6 +26,7 @@ C
 * [CarVehicle](CarVehicle)**
 * [Component](Component)**
 * [CommercialOrganization](CommercialOrganization)**
+* [ChargingStation](ChargingStation)**
 
 D
 * [District](District)**
@@ -35,6 +39,7 @@ E
 
 F
 * [FederalOkrug](FederalOkrug)**
+* [FillingStation](FillingStation)**
 
 G
 * [Garage](Garage)**
@@ -87,6 +92,8 @@ P
 * [PublicHome](PublicHome)**
 * [Position](Position)**
 * [Procedure](Procedure)**
+* [Pedestrian](Pedestrian)**
+* [PublicVehicle](PublicVehicle)**
 
 R
 * [Region](Region)**
@@ -94,6 +101,9 @@ R
 * [RetailStore](RetailStore)**
 * [RetailHub](RetailHub)**
 * [Reference](Reference)** (не добавляй расписание и Route)
+* [Road](Road)**
+* [Railway](Railway)**
+* [RoadSign](RoadSign)**
 
 S
 * [SmallArchitecture](SmallArchitecture)**
@@ -103,6 +113,9 @@ S
 * [School](School)**
 * [Street](Street)**
 * [SocialGroup](SocialGroup) ** (тут надо также перечислить все индивиды - вроде они есть уже в драйве)
+* [Stop](Stop)**
+* [Square](Square)**
+* [Sidewalk](Sidewalk)**
 
 T
 * [TemporalBuilding](TemporalBuilding)**
@@ -112,6 +125,14 @@ T
 * [Tram](Tram)**
 * [TrolleyBus](TrolleyBus)**
 * [Terminal](Terminal)**
+* [TrafficLight](TrafficLight)**
+* [TransportationComplex](TransportationComplex)**
+* [Track](Track)**
+* [TrafficArea](TrafficArea)**
+
+V
+* [v_motorway](v_motorway)**
+* [v_pedestrian](v_pedestrian)**
 
 W
 * [WorkType](WorkType)**
