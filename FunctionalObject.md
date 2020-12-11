@@ -19,9 +19,13 @@
     * [Green](Green) - Зелёное насаждение
       * [Tree](Tree) - Дерево
       * [Bush](Bush) - Куст
+  * [GroundObject](GroundObject) - Почвенный объект
+  * [OOPT](OOPT) - Особо охраняемая природная территория
+  * [AirSpaceObject](AirSpaceObject) - Воздушное пространство
 * [IndustrialObject](IndustrialObject) - Промышленный объект.
   * [Fabric](Fabric) - Завод
   * [EnergeticObject](EnergeticObject) - Энергетический объект
+  * [RubbishObject](RubbishObject) - Мусорный объект
 * [SocialObject](SocialObject) - Социальный объект.
   * [ReligiousObject](ReligiousObject) - Религиозный объект
   * [CommercialObject](CommercialObject) - Коммерческий объект
@@ -59,7 +63,7 @@
   * [MedicalObject](MedicalObject) - Медицинский объект
     * [Pharmacy](Pharmacy) - Аптека
     * [VeterinatyHospital](VeterinatyHospital) - Ветеринарная клиника
-    * [HelthFacility](HelthFacility) - Медицинское учреждение
+    * [HealthFacility](HealthFacility) - Медицинское учреждение
       * [Hospital](Hospital) - Больница
       * [MedicalEduInstitution](MedicalEduInstitution) - Медицинское учебное заведение
       * [NII](NII) - Научно-исследовательский институт
