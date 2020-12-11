@@ -62,17 +62,19 @@
       * [ShoppingEntertainmentMall](ShoppingEntertainmentMall) - Торгово-развлекательный комплекс
       * [ShoppingEntertainmentCentre](ShoppingEntertainmentCentre) - Торгово-развлекательный центр
   * [CulturalObject](CulturalObject) - Культурный объект 
-    * [Bowling](Bowling) - Боулинг.
-    * [ExibitionHall](ExibitionHall)
-    * [Cinema](Cinema) - Кинотеатр.
-    * [Club](Club) - Клуб.
-    * [ConcertHall](ConcertHall) - Концертный зал.
-    * [Museum](Museum) - Музей.
-      * [MemorialPlaque](MemorialPlaque) - Мемориальная доска.
-      * [AparrtmentMuseum](AparrtmentMuseum) - Музей-квартира.
-    * [Memorial](Memorial) - Памятник.
+    * [Bowling](Bowling) - Боулинг
+    * [Zoo](Zoo) - Зоопарк
+    * [ViewPoint](ViewPoint) - Смотровая площадка
+    * [ExibitionHall](ExibitionHall)- Выставочный зал
+    * [Cinema](Cinema) - Кинотеатр
+    * [Club](Club) - Клуб
+    * [ConcertHall](ConcertHall) - Концертный зал
+    * [Museum](Museum) - Музей
+      * [MemorialPlaque](MemorialPlaque) - Мемориальная доска
+      * [AparrtmentMuseum](AparrtmentMuseum) - Музей-квартира
+    * [Memorial](Memorial) - Памятник
       * [Monument](Monument) - Монумент
-    * [Theatre](Theatre) - Театр.
+    * [Theatre](Theatre) - Театр
   * [MedicalObject](MedicalObject) - Медицинский объект
     * [Pharmacy](Pharmacy) - Аптека
     * [VeterinatyHospital](VeterinatyHospital) - Ветеринарная клиника
