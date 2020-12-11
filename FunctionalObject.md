@@ -30,12 +30,21 @@
   * [ReligiousObject](ReligiousObject) - Религиозный объект
   * [CommercialObject](CommercialObject) - Коммерческий объект
     * [Bathhouse](Bathhouse) - Баня
+    * [SPA](SPA) - СПА
     * [Hotel](Hotel) - Гостиницы
       * [GuestHouse](GuestHouse) - Гостевой дом 
       * [Hostel](Hostel) - Хостел
     * [BusinessHub](BusinessHub) - Деловой центр 
       * [BusinessCentre](BusinessCentre) - Бизнес-центр
     * [RetailStore](RetailStore) - Магазин
+      * [AutoStore](AutoStore) - Автомагазин
+      * [ClotheStore](ClotheStore) - Магазин одежды и обуви
+      * [ElectronicsStore](ElectronicsStore) - Магазин электроники
+      * [HardwearStore](HardwearStore) - Строительный магазин
+      * [HouseholdStore](HouseholdStore) - Хозяйственный магазин
+      * [PetStore](PetStore) - Зоомагазин
+      * [PlumbingStore](PlumbingStore) - Магазин сантехники
+      * [SouvenirStore](SouvenirStore) - Сувенирный магазин
       * [Hypermarket](Hypermarket) - Гипермаркет
       * [GiftStore](GiftStore) - Магазин подарков
       * [GroceryStore](GroceryStore) - Продуктовый магазин
