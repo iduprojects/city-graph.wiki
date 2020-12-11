@@ -29,6 +29,7 @@
 * [SocialObject](SocialObject) - Социальный объект.
   * [ReligiousObject](ReligiousObject) - Религиозный объект
   * [CommercialObject](CommercialObject) - Коммерческий объект
+    * [Bathhouse](Bathhouse) - Баня
     * [Hotel](Hotel) - Гостиницы
       * [GuestHouse](GuestHouse) - Гостевой дом 
       * [Hostel](Hostel) - Хостел
@@ -88,16 +89,9 @@
     * [University](University) - Университет
     * [SecondarySchool](SecondarySchool) - Училище
     * [School](School) - Школа
+    * [AutoSchool](AutoSchool) - Автошкола
   * [PublicObject](PublicObject) - Общественный объект
-    * [AdministrativeBuilding](AdministrativeBuilding) - Административное здание
-    * [Bathhouse](Bathhouse) - Баня
-    * [Terminal](Terminal) - Вокзал
-      * [BusStation](BusStation) - Автобусная станция
-      * [AeroStation](AeroStation) - Аэровокзал
-      * [Airport](Airport) - Аэропорт
-      * [RailwayStation](RailwayStation) - Ж/д станция
-      * [RiverStation](RiverStation) - Речной вокзал
-      * [ElectroDepo](ElectroDepo) - Электродепо
+    * [Administrative](Administrative) - Государственные и муниципальные услуги
     * [PublicHome](PublicHome) - Дома
       * [Orphanage](Orphanage) - Детский дом
       * [HomelessHome](HomelessHome) - Дом временного содержания бездомных
@@ -150,6 +144,13 @@
       * [v_pedestrian](v_pedestrian) - Пешеходная.
     * [Track](Track) - Дорожка.
     * [Railway](Railway) - Железная дорога.
+       * [Terminal](Terminal) - Вокзал
+          * [BusStation](BusStation) - Автобусная станция
+          * [AeroStation](AeroStation) - Аэровокзал
+          * [Airport](Airport) - Аэропорт
+          * [RailwayStation](RailwayStation) - Ж/д станция
+          * [RiverStation](RiverStation) - Речной вокзал
+          * [ElectroDepo](ElectroDepo) - Электродепо
     * [Pedestrian](Pedestrian) - Пешеходная зона.
     * [Square](Square) - Площадь.
   * [TrafficArea](TrafficArea) - Проезжая часть.
