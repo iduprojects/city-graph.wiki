@@ -31,6 +31,7 @@
   * [CommercialObject](CommercialObject) - Коммерческий объект
     * [Bathhouse](Bathhouse) - Баня
     * [SPA](SPA) - СПА
+    * [HairDresser](HairDresser) - Парикмахерская
     * [Hotel](Hotel) - Гостиницы
       * [GuestHouse](GuestHouse) - Гостевой дом 
       * [Hostel](Hostel) - Хостел
