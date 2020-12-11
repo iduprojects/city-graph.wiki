@@ -53,6 +53,8 @@
       * [Bar](Bar) - Бар
       * [Cafe](Cafe) - Кафе
       * [Restaurant](Restaurant) - Ресторан
+      * [FastFood](FastFood) - Фастфуд
+      * [Bakery](Bakery) - Пекарня
     * [Market](Market) - Рынок
     * [RetailHub](RetailHub) - Торговый центр
       * [OutletCenter](OutletCenter) - Аутлет-центр
