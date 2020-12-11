@@ -6,3 +6,4 @@
 
 * [Fabric](Fabric) - Завод
 * [EnergeticObject](EnergeticObject) - Энергетический объект
+* [RubbishObject](RubbishObject) - Мусорный объект
