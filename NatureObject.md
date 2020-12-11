@@ -13,3 +13,6 @@
   * [Green](Green) - Зелёное насаждение
     * [Tree](Tree) - Дерево
     * [Bush](Bush) - Куст
+* [GroundObject](GroundObject) - Почвенный объект
+* [OOPT](OOPT) - Особо охраняемая природная территория
+* [AirSpaceObject](AirSpaceObject) - Воздушное пространство
