@@ -5,7 +5,7 @@
 
 ## Подклассы:
 * Класс [MovableObject](MovableObject)
-* Класс [SquareObject](SquareObject)
+* Класс [AreaObject](AreaObject)
 * Класс [NetObject](NetObject)
 * Класс [PointObject](PointObject)
 
